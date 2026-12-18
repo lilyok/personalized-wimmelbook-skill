@@ -2,9 +2,20 @@
 
 A [Codex skill](https://developers.openai.com/codex/skills/) for turning family photos into a personalized seek-and-find picture book and finding a printer that delivers to your city.
 
-A *Wimmelbook* is a picture book full of little stories to discover. Imagine a child following a crab across a tide pool. On the next page the same child ducks under an apple branch as a squirrel drops a nut. The reader finds the child once on each illustrated page, then looks for the smaller stories.
+A *Wimmelbook* is a picture book full of little stories to discover. The reader finds the child once on each illustrated page, then looks for the smaller stories.
 
 The skill works in stages. You can use just the printer comparison, review two sample illustrations, revise one scene or finish a complete book. The instructions are in English. Ask for the book and conversation in your preferred language.
+
+## Sample pages
+
+Meet Milo, a fictional child. Can you spot the crescent moon on his hat in both scenes?
+
+| At the tide pool | In the apple orchard |
+| :---: | :---: |
+| [![Milo crouches on a rock and points at an orange crab as seals bask in the distance.](tide-pool.jpg)](tide-pool.jpg) | [![Milo ducks under an apple branch as a red squirrel drops a hazelnut above him.](apple-orchard.jpg)](apple-orchard.jpg) |
+| Where is the octopus hiding? | Who is peeking over the apple basket? |
+
+The first illustration was generated from text. It was the only visual reference for the second. No family photos were used.
 
 ## Install
 
