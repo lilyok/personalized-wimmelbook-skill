@@ -1,0 +1,14 @@
+# Keep private work outside this checkout. Allow only the skill distribution.
+/*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/illustration.md
+!/printing.md
+!/preflight.py
+!/example.csv
+!/agents/
+/agents/*
+!/agents/openai.yaml
+
+!/test_preflight.py
