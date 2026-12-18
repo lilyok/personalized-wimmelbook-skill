@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personalized Wimmelbook"
+  short_description: "Design seek-and-find books and compare local print delivery"
+  default_prompt: "Use $personalized-wimmelbook to compare printers that deliver to my city, then plan a custom animal book using my family photos."
